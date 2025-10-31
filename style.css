@@ -1,0 +1,477 @@
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: black;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.logo {
+  width: 130px;
+  height: auto;
+}
+
+.top-contents {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap; 
+  background-color: black;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.dropdown-menu {
+  position: absolute;
+  width: auto;
+  min-width: 180px;
+}
+
+.next-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: auto;
+  min-width: 180px;
+}
+
+.user-info {
+  background-color: black;
+  color: white;
+  border: 1px solid #333;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.user-info:hover {
+  border-color: white;
+}
+
+@media (max-width: 900px) {
+  body{
+    background-color: #00b4d8;
+  }
+  .top {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .svg-car{
+    width: 100px;
+  }
+
+  .top-contents {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .nav-list {
+    flex-direction: row; 
+    align-items: center;
+  }
+
+  .user-info {
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    width: 100px;
+  }
+}
+
+section {
+  padding: 80px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.car-section_two {
+  background: linear-gradient(135deg, #0b0b0b, #1a1a1a);
+  color: #fff;
+}
+
+.car_left_content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.car_left_content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.car_left_content button {
+  padding: 10px 20px;
+  background: #00b4d8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.car_left_content button:hover {
+  background: #0096c7;
+}
+
+.car_right_content {
+  flex: 1;
+  text-align: center;
+}
+
+.car_right_content img {
+  width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+.section_two {
+  background: #f9f9f9;
+  color: #222;
+  display: flex;
+}
+
+.sec_content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.inside_sec_content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.inside_sec_content h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.inside_sec_content p {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.section_two_img {
+  flex: 1;
+  text-align: center;
+}
+
+.section_two_img img {
+  width: 80%;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+
+.section_two:nth-of-type(2n) .sec_content {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .car_left_content, 
+  .car_right_content,
+  .inside_sec_content, 
+  .section_two_img {
+    max-width: 100%;
+  }
+
+  .section_two_img img {
+    width: 100%;
+  }
+}
+.car-section_one {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 10%;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, #ffffff, #f7f7f7);
+  gap: 40px;
+}
+
+.car_left_content h1 {
+  font-size: 2.8rem;
+  line-height: 1.3;
+  font-weight: 600;
+  color: #111;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(150px, 1fr));
+  gap: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.stat-box {
+  background: #fff;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.stat-box:nth-child(2n) { border-right: none; }
+.stat-box:nth-last-child(-n+2) { border-bottom: none; }
+
+.stat-box h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.stat-box h2 span {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #666;
+}
+
+.stat-box .label {
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  color: #888;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .car-section_one {
+    flex-direction: column;
+    text-align: center;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 900px){
+  .h-auto{
+    width: 20rem;
+  }
+}
+
+footer {
+      background-color: #ffffff;
+      color: #333;
+      text-align: center;
+      padding: 60px 20px 40px;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+    }
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #ccc;
+}
+
+.footer-col {
+    /* flex: 1 1 250px; */
+    min-width: 200px;
+    text-align: left;
+    color: #333;
+    text-transform: uppercase;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.footer-center {
+  text-align: center;
+  align-items: center;
+}
+
+.footer-logo img {
+  width: 60px;
+  margin: 0 auto 10px;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-right button {
+  background-color: #fff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.footer-right button:hover {
+  background-color: #f5f5f5;
+}
+.footer-right a{
+  color: #888;
+  text-decoration: none;
+  margin: 0 5px;
+}
+.footer-right a:hover{
+  color: #000;
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  color: #888;
+  font-size: 11px;
+}
+
+.footer-bottom a {
+  color: #888;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.footer-bottom a:hover {
+  color: #000;
+}
+/* from here starts the profile cards css code*/
+.profile-card {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 320px;
+  background: rgb(0, 0, 0);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.6);
+  box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+  text-align: center;
+  padding: 20px;
+  z-index: 1000;
+  color: white;
+}
+
+.profile-card.active {
+  display: block;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  right: 15px;
+  font-size: 26px;
+  cursor: pointer;
+  color: #333;
+  transition: color 0.3s ease;
+}
+.close-btn:hover {
+  color: red;
+}
+
+.profile-card img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+}
+
+.profile-social-links {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.profile-social-links li {
+  margin: 0 5px;
+}
+.profile-social-links img {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s;
+}
+.profile-social-links img:hover {
+  transform: scale(1.1);
+}
+.profile-card {
+  opacity: 10;
+  transition: opacity 0.3s ease;
+}
+.profile-card.active {
+  display: block;
+  opacity: 1;
+}
+/* Hide the menu button on desktop */
+.menu-btn {
+  display: none;
+  background: black;
+  color: white;
+  border: 1px solid #333;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Mobile styles */
+@media (max-width: 900px) {
+  .menu-btn {
+    display: block;
+  }
+
+  /* Hide nav menu by default on mobile */
+  #navMenu {
+    display: none;
+    flex-direction: column;
+    background-color: black;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    width: 200px;
+    border-radius: 8px;
+    padding: 10px;
+    z-index: 100;
+  }
+
+  /* Show nav when active */
+  #navMenu.active {
+    display: flex;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-item .btn,
+  .top-rest {
+    width: 100%;
+    text-align: left;
+  }
+}
